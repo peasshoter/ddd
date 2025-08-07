@@ -1,0 +1,506 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0A7117DB-B7E6-442E-A731-9E9155895D2E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\Il2CppDummyDll.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\System.dll</HintPath>
+    </Reference>
+    <Reference Include="FMODUnity">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\FMODUnity.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\DOTween.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="SrejonKhan.AsyncImageLibrary.Runtime">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\SrejonKhan.AsyncImageLibrary.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.VideoModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>F:\软件\吾爱破解工具包\Tools\AndroidTools\Il2CppDumper-win-v6.7.46\DummyDll\System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddGoldUI.cs" />
+    <Compile Include="AESHelper.cs" />
+    <Compile Include="AliPay.cs" />
+    <Compile Include="AnimationOrTween\Direction.cs" />
+    <Compile Include="AppConst.cs" />
+    <Compile Include="AppManager.cs" />
+    <Compile Include="AppStoreHelper.cs" />
+    <Compile Include="AppTime.cs" />
+    <Compile Include="AudioSynthesis\Bank\AssetManager.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Effects\Chorus.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Effects\Delay.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Effects\Flanger.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Effects\IAudioEffect.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Envelope.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\EnvelopeStateEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Filter.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\FilterTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\GeneratorStateEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\Generator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\GeneratorParameters.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\SampleGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\SawGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\SineGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\SquareGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\TriangleGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Generators\WhiteNoiseGenerator.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\InterpolationEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\Lfo.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\LfoStateEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\LoopModeEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\Components\WaveformEnum.cs" />
+    <Compile Include="AudioSynthesis\Bank\DescriptorList.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\CustomDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\EnvelopeDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\FilterDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\GeneratorDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\IDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\Descriptors\LfoDescriptor.cs" />
+    <Compile Include="AudioSynthesis\Bank\PatchAsset.cs" />
+    <Compile Include="AudioSynthesis\Bank\PatchBank.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\BasicPatch.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\Fm2Patch.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\MultiPatch.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\Patch.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\Sf2Patch.cs" />
+    <Compile Include="AudioSynthesis\Bank\Patches\SfzPatch.cs" />
+    <Compile Include="AudioSynthesis\Bank\SampleDataAsset.cs" />
+    <Compile Include="AudioSynthesis\IResource.cs" />
+    <Compile Include="AudioSynthesis\Midi\ControllerTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\MetaDataEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\MetaEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\MetaNumberEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\MetaTextEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\MidiEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\RealTimeEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\SystemCommonEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\Event\SystemExclusiveEvent.cs" />
+    <Compile Include="AudioSynthesis\Midi\MetaEventTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Midi\MidiEventTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Midi\MidiFile.cs" />
+    <Compile Include="AudioSynthesis\Midi\MidiHelper.cs" />
+    <Compile Include="AudioSynthesis\Midi\MidiTrack.cs" />
+    <Compile Include="AudioSynthesis\Midi\SystemCommonTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Sequencer\MidiFileSequencer.cs" />
+    <Compile Include="AudioSynthesis\Sequencer\MidiInputSequencer.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\GeneratorChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\InstrumentChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\ModulatorChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\PresetHeaderChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\SampleHeaderChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Chunks\ZoneChunk.cs" />
+    <Compile Include="AudioSynthesis\Sf2\ControllerSourceEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\DirectionEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Generator.cs" />
+    <Compile Include="AudioSynthesis\Sf2\GeneratorEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Instrument.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Modulator.cs" />
+    <Compile Include="AudioSynthesis\Sf2\ModulatorType.cs" />
+    <Compile Include="AudioSynthesis\Sf2\PolarityEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\PresetHeader.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SampleHeader.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Sf2Region.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SFSampleLink.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SoundFont.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SoundFontInfo.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SoundFontPresets.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SoundFontSampleData.cs" />
+    <Compile Include="AudioSynthesis\Sf2\SourceTypeEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\TransformEnum.cs" />
+    <Compile Include="AudioSynthesis\Sf2\Zone.cs" />
+    <Compile Include="AudioSynthesis\Sfz\SfzReader.cs" />
+    <Compile Include="AudioSynthesis\Sfz\SfzRegion.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\CCValue.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\MidiMessage.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\PanComponent.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\PanFormulaEnum.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\Synthesizer.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\SynthHelper.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\SynthParameters.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\UnionData.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\Voice.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\VoiceManager.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\VoiceParameters.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\VoiceStateEnum.cs" />
+    <Compile Include="AudioSynthesis\Synthesis\VoiceStealEnum.cs" />
+    <Compile Include="AudioSynthesis\Util\BigEndianHelper.cs" />
+    <Compile Include="AudioSynthesis\Util\IOHelper.cs" />
+    <Compile Include="AudioSynthesis\Util\LittleEndianHelper.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\Chunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\CueChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\DataChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\FactChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\FormatChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\InstrumentChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\LabelChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\LabeledTextChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\ListChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\NoteChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\PlaylistChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\RiffTypeChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\SamplerChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Riff\UnknownChunk.cs" />
+    <Compile Include="AudioSynthesis\Util\Tables.cs" />
+    <Compile Include="AudioSynthesis\Wave\PcmData.cs" />
+    <Compile Include="AudioSynthesis\Wave\PcmData16Bit.cs" />
+    <Compile Include="AudioSynthesis\Wave\PcmData24Bit.cs" />
+    <Compile Include="AudioSynthesis\Wave\PcmData32Bit.cs" />
+    <Compile Include="AudioSynthesis\Wave\PcmData8Bit.cs" />
+    <Compile Include="AudioSynthesis\Wave\WaveFile.cs" />
+    <Compile Include="AudioSynthesis\Wave\WaveFileReader.cs" />
+    <Compile Include="AudioSynthesis\Wave\WaveFileWriter.cs" />
+    <Compile Include="AudioSynthesis\Wave\WaveHelper.cs" />
+    <Compile Include="AutoRobot.cs" />
+    <Compile Include="BarLine.cs" />
+    <Compile Include="BaseGameLogic.cs" />
+    <Compile Include="BaseGameScene.cs" />
+    <Compile Include="BaseScene.cs" />
+    <Compile Include="BaseUI.cs" />
+    <Compile Include="BinarySerializer.cs" />
+    <Compile Include="BindMobileUI_2.cs" />
+    <Compile Include="BleMidiParser.cs" />
+    <Compile Include="BlockchainActive.cs" />
+    <Compile Include="BoolCrypto.cs" />
+    <Compile Include="Broadcast.cs" />
+    <Compile Include="ChatItem.cs" />
+    <Compile Include="CKeyAssign.cs" />
+    <Compile Include="ComboScript.cs" />
+    <Compile Include="Common.cs" />
+    <Compile Include="ConvertUTF8.cs" />
+    <Compile Include="CrackHandler.cs" />
+    <Compile Include="CryptoBase.cs" />
+    <Compile Include="CSetDef.cs" />
+    <Compile Include="CSV.cs" />
+    <Compile Include="CustomConfig.cs" />
+    <Compile Include="CWin32.cs" />
+    <Compile Include="DelayTestUI.cs" />
+    <Compile Include="DeviceChangeUI.cs" />
+    <Compile Include="DeviceMgrItem.cs" />
+    <Compile Include="DeviceMgrUI.cs" />
+    <Compile Include="DG\Tweening\DOTweenCYInstruction.cs" />
+    <Compile Include="DG\Tweening\DOTweenModuleAudio.cs" />
+    <Compile Include="DG\Tweening\DOTweenModulePhysics.cs" />
+    <Compile Include="DG\Tweening\DOTweenModulePhysics2D.cs" />
+    <Compile Include="DG\Tweening\DOTweenModuleSprite.cs" />
+    <Compile Include="DG\Tweening\DOTweenModuleUI.cs" />
+    <Compile Include="DG\Tweening\DOTweenModuleUnityVersion.cs" />
+    <Compile Include="DG\Tweening\DOTweenModuleUtils.cs" />
+    <Compile Include="DownloadState.cs" />
+    <Compile Include="DownloadTask.cs" />
+    <Compile Include="DTXLite\CChip.cs" />
+    <Compile Include="DTXLite\CChipExtension.cs" />
+    <Compile Include="DTXLite\DTXLoader.cs" />
+    <Compile Include="DTXLite\EChannel.cs" />
+    <Compile Include="DTXLite\EDuration.cs" />
+    <Compile Include="DTXLite\EHandedness.cs" />
+    <Compile Include="DTXLite\ELinkType.cs" />
+    <Compile Include="DTXLite\ESoftHeavySound.cs" />
+    <Compile Include="DTXLite\ETechnique.cs" />
+    <Compile Include="EInputDevice.cs" />
+    <Compile Include="ELane.cs" />
+    <Compile Include="EnumConverter.cs" />
+    <Compile Include="EPad.cs" />
+    <Compile Include="EventCenter.cs" />
+    <Compile Include="EventDelegate.cs" />
+    <Compile Include="EventKey.cs" />
+    <Compile Include="EventTouch.cs" />
+    <Compile Include="EventTriggerListener.cs" />
+    <Compile Include="FastBitConv.cs" />
+    <Compile Include="Favorites.cs" />
+    <Compile Include="FilterHelper.cs" />
+    <Compile Include="FloatCrypto.cs" />
+    <Compile Include="FmodMusicManager.cs" />
+    <Compile Include="Folder.cs" />
+    <Compile Include="FolderInfo.cs" />
+    <Compile Include="FolderType.cs" />
+    <Compile Include="GameLogic.cs" />
+    <Compile Include="GameRules.cs" />
+    <Compile Include="GameRun.cs" />
+    <Compile Include="GameRunConfig.cs" />
+    <Compile Include="GameScene1.cs" />
+    <Compile Include="GameScene2.cs" />
+    <Compile Include="GameScene2Touch.cs" />
+    <Compile Include="GameScene3.cs" />
+    <Compile Include="GameScene4.cs" />
+    <Compile Include="GameScene5.cs" />
+    <Compile Include="GameSceneJumpNumber.cs" />
+    <Compile Include="GameState.cs" />
+    <Compile Include="GameViewMode.cs" />
+    <Compile Include="GeneralSettingItem.cs" />
+    <Compile Include="GeneralSettingUI.cs" />
+    <Compile Include="Goods.cs" />
+    <Compile Include="GZipUtil.cs" />
+    <Compile Include="HelpUI.cs" />
+    <Compile Include="HitEvent.cs" />
+    <Compile Include="Home.cs" />
+    <Compile Include="HomePanelType.cs" />
+    <Compile Include="HomeUI.cs" />
+    <Compile Include="HorseLamp.cs" />
+    <Compile Include="HorseLamp2.cs" />
+    <Compile Include="HttpHelper.cs" />
+    <Compile Include="HyperlinkText.cs" />
+    <Compile Include="InputDevice.cs" />
+    <Compile Include="InputDeviceState.cs" />
+    <Compile Include="InputManager.cs" />
+    <Compile Include="Input_Bluetooth.cs" />
+    <Compile Include="Input_Keyboard.cs" />
+    <Compile Include="Input_Mac_USB.cs" />
+    <Compile Include="Input_Mobile_USB.cs" />
+    <Compile Include="Input_Windows_USB.cs" />
+    <Compile Include="InstrumentType.cs" />
+    <Compile Include="IntCrypto.cs" />
+    <Compile Include="ItemH.cs" />
+    <Compile Include="ItemSongLevel.cs" />
+    <Compile Include="Judge.cs" />
+    <Compile Include="KeyConfig.cs" />
+    <Compile Include="KeyMap.cs" />
+    <Compile Include="Language.2.cs" />
+    <Compile Include="LANGUAGE.cs" />
+    <Compile Include="LanguageUIText.cs" />
+    <Compile Include="LinkOpener.cs" />
+    <Compile Include="LinkSpriteText.cs" />
+    <Compile Include="LitJson\ArrayMetadata.cs" />
+    <Compile Include="LitJson\Condition.cs" />
+    <Compile Include="LitJson\ExporterFunc.2.cs" />
+    <Compile Include="LitJson\ExporterFunc.cs" />
+    <Compile Include="LitJson\FsmContext.cs" />
+    <Compile Include="LitJson\IJsonWrapper.cs" />
+    <Compile Include="LitJson\ImporterFunc.2.cs" />
+    <Compile Include="LitJson\ImporterFunc.cs" />
+    <Compile Include="LitJson\JsonData.cs" />
+    <Compile Include="LitJson\JsonException.cs" />
+    <Compile Include="LitJson\JsonMapper.cs" />
+    <Compile Include="LitJson\JsonMockWrapper.cs" />
+    <Compile Include="LitJson\JsonReader.cs" />
+    <Compile Include="LitJson\JsonToken.cs" />
+    <Compile Include="LitJson\JsonType.cs" />
+    <Compile Include="LitJson\JsonWriter.cs" />
+    <Compile Include="LitJson\Lexer.cs" />
+    <Compile Include="LitJson\ObjectMetadata.cs" />
+    <Compile Include="LitJson\OrderedDictionaryEnumerator.cs" />
+    <Compile Include="LitJson\ParserToken.cs" />
+    <Compile Include="LitJson\PropertyMetadata.cs" />
+    <Compile Include="LitJson\WrapperFactory.cs" />
+    <Compile Include="LitJson\WriterContext.cs" />
+    <Compile Include="LoadingSong.cs" />
+    <Compile Include="LoadingUI.cs" />
+    <Compile Include="LocalConfig.cs" />
+    <Compile Include="LogicType.cs" />
+    <Compile Include="LoginUI.cs" />
+    <Compile Include="LongCrypto.cs" />
+    <Compile Include="Loom.cs" />
+    <Compile Include="MessageBox.cs" />
+    <Compile Include="MessageBoxType.cs" />
+    <Compile Include="MidiEventWithTiming.cs" />
+    <Compile Include="MidiJack\MidiChannel.cs" />
+    <Compile Include="MidiJack\MidiDriver.cs" />
+    <Compile Include="MidiJack\MidiMaster.cs" />
+    <Compile Include="MidiJack\MidiMessage.cs" />
+    <Compile Include="MidiJack\MidiStateUpdater.cs" />
+    <Compile Include="MidiParser\ControlChangeType.cs" />
+    <Compile Include="MidiParser\MetaEventType.cs" />
+    <Compile Include="MidiParser\MidiEvent.cs" />
+    <Compile Include="MidiParser\MidiEventType.cs" />
+    <Compile Include="MidiParser\MidiFile.cs" />
+    <Compile Include="MidiParser\MidiTrack.cs" />
+    <Compile Include="MidiParser\TextEvent.cs" />
+    <Compile Include="MidiParser\TextEventType.cs" />
+    <Compile Include="MidiPlayer.cs" />
+    <Compile Include="MonoPInvokeCallbackAttribute.cs" />
+    <Compile Include="MsgData.cs" />
+    <Compile Include="MuseScore.cs" />
+    <Compile Include="NAudio\Manufacturers.cs" />
+    <Compile Include="NAudio\Midi\MidiCommandCode.cs" />
+    <Compile Include="NAudio\Midi\MidiEvent.cs" />
+    <Compile Include="NAudio\Midi\MidiIn.cs" />
+    <Compile Include="NAudio\Midi\MidiInCapabilities.cs" />
+    <Compile Include="NAudio\Midi\MidiInMessageEventArgs.cs" />
+    <Compile Include="NAudio\Midi\MidiInterop.cs" />
+    <Compile Include="NAudio\Midi\NoteEvent.cs" />
+    <Compile Include="NAudio\Midi\NoteOnEvent.cs" />
+    <Compile Include="NAudio\MmException.cs" />
+    <Compile Include="NAudio\MmResult.cs" />
+    <Compile Include="Network.cs" />
+    <Compile Include="OnMidiInputEventListener.cs" />
+    <Compile Include="PadSettingUI.cs" />
+    <Compile Include="PianoLogic.cs" />
+    <Compile Include="PianoScene.cs" />
+    <Compile Include="PKRoomListItem.cs" />
+    <Compile Include="PKRoomListUI.cs" />
+    <Compile Include="PlatformInterface.cs" />
+    <Compile Include="PlayCtrlUI.cs" />
+    <Compile Include="PlayCtrlUITouchFlag.cs" />
+    <Compile Include="PlayerData.cs" />
+    <Compile Include="PlayerInfoUI.cs" />
+    <Compile Include="PlayerRecord.cs" />
+    <Compile Include="ProgressListener.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropList.cs" />
+    <Compile Include="RankListUI.cs" />
+    <Compile Include="RightItem.cs" />
+    <Compile Include="RightTips.cs" />
+    <Compile Include="RightTipsItem.cs" />
+    <Compile Include="ScoreAnim.cs" />
+    <Compile Include="ScreenLog.cs" />
+    <Compile Include="ScrollViewType.cs" />
+    <Compile Include="SearchUI.cs" />
+    <Compile Include="SelectLanguageToggle.cs" />
+    <Compile Include="ServerAndress.cs" />
+    <Compile Include="SettlementUI.cs" />
+    <Compile Include="SharpAESCrypt\OperationMode.cs" />
+    <Compile Include="SharpAESCrypt\SharpAESCrypt.cs" />
+    <Compile Include="SharpAESCrypt\Strings.cs" />
+    <Compile Include="ShortcutPads.cs" />
+    <Compile Include="SineLine.cs" />
+    <Compile Include="SocketClient4.cs" />
+    <Compile Include="SocketDebug.cs" />
+    <Compile Include="SocketIPC.cs" />
+    <Compile Include="SongConfig.cs" />
+    <Compile Include="SongDownloadManager.cs" />
+    <Compile Include="SongFile.cs" />
+    <Compile Include="SongInfo.cs" />
+    <Compile Include="SpCtrl.cs" />
+    <Compile Include="Splash.cs" />
+    <Compile Include="SpMsh\CameraUtility.cs" />
+    <Compile Include="SpMsh\CubicBezierCurve.cs" />
+    <Compile Include="SpMsh\CurveSample.cs" />
+    <Compile Include="SpMsh\ExampleContortAlong.cs" />
+    <Compile Include="SpMsh\ExampleFollowSpline.cs" />
+    <Compile Include="SpMsh\ExampleGrowingRoot.cs" />
+    <Compile Include="SpMsh\ExampleSower.cs" />
+    <Compile Include="SpMsh\ExampleTentacle.cs" />
+    <Compile Include="SpMsh\ExampleTrack.cs" />
+    <Compile Include="SpMsh\ExtrusionSegment.cs" />
+    <Compile Include="SpMsh\ListChangedEventArgs.cs" />
+    <Compile Include="SpMsh\ListChangeHandler.cs" />
+    <Compile Include="SpMsh\ListChangeType.cs" />
+    <Compile Include="SpMsh\MeshBender.cs" />
+    <Compile Include="SpMsh\MeshUtility.cs" />
+    <Compile Include="SpMsh\MeshVertex.cs" />
+    <Compile Include="SpMsh\RopeBuilder.cs" />
+    <Compile Include="SpMsh\SourceMesh.cs" />
+    <Compile Include="SpMsh\Spl.cs" />
+    <Compile Include="SpMsh\SplineExtrusion.cs" />
+    <Compile Include="SpMsh\SplineMeshTiling.cs" />
+    <Compile Include="SpMsh\SpNode.cs" />
+    <Compile Include="SpMsh\SpSmoother.cs" />
+    <Compile Include="SpMsh\TrackSegment.cs" />
+    <Compile Include="SpMsh\TransformedMesh.cs" />
+    <Compile Include="SpMsh\UOUtility.cs" />
+    <Compile Include="StaffParser.cs" />
+    <Compile Include="Staff\BarInfo.cs" />
+    <Compile Include="Staff\Click.cs" />
+    <Compile Include="Staff\CNote.cs" />
+    <Compile Include="Staff\Common.cs" />
+    <Compile Include="Staff\CreateNote.cs" />
+    <Compile Include="Staff\CrescDimInfo.cs" />
+    <Compile Include="Staff\EStemDir.cs" />
+    <Compile Include="Staff\RedNote.cs" />
+    <Compile Include="Staff\StaffData.cs" />
+    <Compile Include="Staff\StaffHelper.cs" />
+    <Compile Include="Staff\StaffLogic.cs" />
+    <Compile Include="Staff\StaffMain.cs" />
+    <Compile Include="Staff\StaffPlay.cs" />
+    <Compile Include="Staff\StaffUI.cs" />
+    <Compile Include="StatementUI.cs" />
+    <Compile Include="STInputEvent.cs" />
+    <Compile Include="STPadValue.cs" />
+    <Compile Include="SystemSettingUI.cs" />
+    <Compile Include="TaiGuTopBG.cs" />
+    <Compile Include="TaiGuTouch.cs" />
+    <Compile Include="TCrypto.cs" />
+    <Compile Include="TextureMgr.cs" />
+    <Compile Include="ToneSettingUI.cs" />
+    <Compile Include="TopNav.cs" />
+    <Compile Include="TopToggle.cs" />
+    <Compile Include="TweenCurve.cs" />
+    <Compile Include="UITweener.cs" />
+    <Compile Include="UnityMidi\StreamingAssetResouce.cs" />
+    <Compile Include="UserData.cs" />
+    <Compile Include="VerifyCodeUI.cs" />
+    <Compile Include="Video.cs" />
+    <Compile Include="VideoUI.cs" />
+    <Compile Include="VS.cs" />
+    <Compile Include="VS_Rsp.cs" />
+    <Compile Include="WelcomeUI.cs" />
+    <Compile Include="Withdraw.cs" />
+    <Compile Include="WordGroup.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
